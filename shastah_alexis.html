@@ -1,0 +1,207 @@
+<!DOCTYPE>
+<html>
+<head>
+<title>Blush & Blaze - by Shastah & Alexis</title>
+<style>
+body { background-color: #ffd6e7; font-family: sans-serif; margin: 0; color: #4a0a22; }
+header { background: white; text-align: center; padding: 10px; border-bottom: 5px solid #a4133c; }
+h1 { color: #a4133c; font-size: 45px; margin: 5px; }
+h2, h3 { color: #a4133c; }
+nav a { display: inline-block; background: white; border: 2px solid #a4133c; color: #a4133c; padding: 8px 12px; margin: 2px; border-radius: 20px; font-weight: bold; text-decoration: none; }
+nav a:hover { background: #a4133c; color: white; }
+button, .btn { background: #a4133c; color: white; border: none; padding: 10px 15px; border-radius: 20px; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+main { max-width: 850px; margin: auto; padding: 12px; }
+.panel { display: none; }
+.panel:target { display: block; }
+#home { display: block; }
+.panel:target ~ #home { display: none; }
+.box, .card { background: white; padding: 15px; border-radius: 15px; margin-bottom: 15px; border: 2px solid pink; }
+.card img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; }
+.cause { background: #a4133c; color: white; padding: 15px; border-radius: 15px; text-align: center; margin-bottom: 15px; }
+input, select, textarea { width: 95%; padding: 10px; margin: 5px 0 10px 0; border: 2px solid pink; border-radius: 10px; font-family: inherit; }
+.cart-item { background: #fff0f5; padding: 10px; border-radius: 10px; margin-bottom: 8px; }
+.cart-item input { width: auto; }
+footer { background: #4a0a22; color: white; text-align: center; padding: 20px; }
+</style>
+</head>
+<body>
+
+<header>
+<p style="background:#a4133c; color:white; padding:8px; margin:0;">30% of our profit goes to stray animals 🐾</p>
+<h1>Blush & Blaze</h1>
+<p><b>Soft in Pink, Bold in Red.</b><br>by Shastah & Alexis | 10 - Tanzanite</p>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#shop">Shop</a>
+<a href="#services">Services</a>
+<a href="#cause">Our Cause</a>
+<a href="#donations">Donations </a>
+<a href="#adoptions">Adoptions 🐾</a>
+<a href="#contact">Contact</a>
+</nav>
+<p><a href="#cart" class="btn">👜 Go to Cart</a></p>
+</header>
+
+<main>
+<div id="cart" class="panel">
+<div class="box">
+<h2>Your Cart 👜</h2>
+<p>Checkout here! </p>
+<form action="#contact">
+<div class="cart-item"><input type="checkbox"> Blush Bundle 1 - Pink Makeup Set <b>₱500 - ₱670</b></div>
+<div class="cart-item"><input type="checkbox"> Blush Bundle 2 - ColourPop Set <b>₱550 - ₱600</b></div>
+<div class="cart-item"><input type="checkbox"> Blush Bundle 3 - Pink Dress Set <b>₱670 - ₱770</b></div>
+<div class="cart-item"><input type="checkbox"> Blush Bundle 4 - Pink Heels & Bag <b>₱780 - ₱800</b></div>    
+<div class="cart-item"><input type="checkbox"> Blush Bundle 5 - Pink Sweater & Burberry Set <b>₱800 - ₱900</b></div>
+<div class="cart-item"><input type="checkbox"> Blush Bundle 6 - Pink Blazer & Sneakers Set <b>₱750 - ₱850</b></div>
+<div class="cart-item"><input type="checkbox"> Blaze Bundle 1 - Red Makeup Set <b>₱500 - ₱650</b></div>
+<div class="cart-item"><input type="checkbox"> Blaze Bundle 2 - Red Heels & Bag <b>₱700 - ₱850</b></div>
+<div class="cart-item"><input type="checkbox"> Blaze Bundle 3 - Kylie Red Set <b>₱600 - ₱700</b></div>
+<div class="cart-item"><input type="checkbox"> Blaze Bundle 4 - Blush x Blaze Mix <b>₱550 - ₱600</b></div>
+<div class="cart-item"><input type="checkbox"> Blaze Bundle 5 - Red Heels & YSL Set <b>₱850 - ₱950</b></div>
+<div class="cart-item"><input type="checkbox"> Blaze Bundle 6 - Red Lipstick Set <b>₱600 - ₱700</b></div>
+<br>
+<label>Your Name:</label>
+<input required placeholder="Your name">
+<label>Payment:</label>
+<select><option>GCash</option><option>Bank Transfer</option><option>COD</option></select>
+<button type="submit">Checkout 💌</button>
+</form>
+<p><a href="#shop" class="btn">Continue Shopping</a></p>
+</div>
+</div>
+
+<div id="shop" class="panel">
+<div class="box">
+<h2>Shop By Mood</h2>
+<p>Most of our items are sold in bundles so you get a full look in one go!</p>
+<p>Add to cart here!</p>
+</div>
+<div class="card"><img src="pic2.jpg" alt="Pink makeup flatlay"><h3>Blush Bundle 1 - Pink Makeup Set</h3><p><b>₱500 - ₱670</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic5.jpg" alt="Pink ColourPop makeup"><h3>Blush Bundle 2 - ColourPop Set</h3><p><b>₱550 - ₱600</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic6.jpg" alt="Pink dress and red sweater"><h3>Blush Bundle 3 - Pink Dress Set</h3><p><b>₱670 - ₱770</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic8.jpg" alt="Pink heels and pink bag"><h3>Blush Bundle 4 - Pink Heels & Bag</h3><p><b>₱780 - ₱800</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic10.jpg" alt="Pink sweater, Burberry perfume, pearl necklace and blush"><h3>Blush Bundle 5 - Pink Sweater & Burberry Set</h3><p><b>₱800 - ₱900</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic12.jpg" alt="Pink blazer, pink sneakers, pink perfume and lip gloss"><h3>Blush Bundle 6 - Pink Blazer & Sneakers Set</h3><p><b>₱750 - ₱850</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic3.jpg" alt="Red makeup and perfume"><h3>Blaze Bundle 1 - Red Makeup Set</h3><p><b>₱500 - ₱650</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic4.jpg" alt="Red heels and red bag"><h3>Blaze Bundle 2 - Red Heels & Bag</h3><p><b>₱700 - ₱850</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic7.jpg" alt="Kylie red and pink makeup"><h3>Blaze Bundle 3 - Kylie Red Set</h3><p><b>₱600 - ₱700</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic1.jpg" alt="Pink top and red skirt outfit"><h3>Blaze Bundle 4 - Blush x Blaze Mix</h3><p><b>₱550 - ₱600</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic9.jpg" alt="Red heels, red bag, YSL perfume, jeans, watch and cherry necklace"><h3>Blaze Bundle 5 - Red Heels & YSL Set</h3><p><b>₱850 - ₱950</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+<div class="card"><img src="pic11.jpg" alt="Red and pink lipsticks"><h3>Blaze Bundle 6 - Red Lipstick Set</h3><p><b>₱600 - ₱700</b></p><a href="#cart" class="btn">Add to Cart</a></div>
+</div>
+
+
+<div id="about" class="panel">
+<div class="box">
+<h2>About Us</h2>
+<p>Hi! We're Shastah and Alexis, two besties from 10 - Tanzanite who decided to turn our different vibes into one shop! </p>
+<p><b>Blush</b> = Shastah - Pink, soft, and lively.<br><b>Blaze</b> = Alexis - Red, bold, and fierce.</p>
+<p>We started Blush & Blaze because we love fashion and makeup, but we also really love animals. So why not do both?</p>
+</div>
+</div>
+
+<div id="services" class="panel">
+<div class="box">
+<h2>How To Order?</h2>
+<ol>
+<li>Pick your mood - Blush or Blaze?</li>
+<li>Go to Shop and pick your bundle</li>
+<li>Click Add to Cart, it will bring you to your Cart</li>
+<li>Check the items you want and Checkout</li>
+<li>Pay - COD, GCash or Bank Transfer</li>
+<li>Wait for your delivery 💌</li>
+</ol>
+<a href="#contact" class="btn">Message Us</a>
+</div>
+</div>
+
+<div id="cause" class="panel">
+<div class="cause">
+<h2 style="color:white;">Our Cause</h2>
+<p>Blush & Blaze isn't just for humans, it's for strays too!</p>
+<p>For every ₱100, ₱30 goes to them.</p>
+</div>
+<div class="box">
+<h3>Your purchase helps fund their:</h3>
+<p>Food, Shelter, Supplies, Medicine</p>
+<a href="#donations" class="btn">Donate</a>
+<a href="#adoptions" class="btn">Adopt</a>
+</div>
+</div>
+
+<div id="donations" class="panel">
+<div class="box">
+<h2>Donate With Love 💖</h2>
+<p>Thank you for helping our strays. Any amount really means a lot to them.</p>
+<form action="#donations">
+<label>Choose amount:</label><br>
+<input type="radio" name="amount" value="100" checked style="width:auto;"> ₱100<br>
+<input type="radio" name="amount" value="300" style="width:auto;"> ₱300<br>
+<input type="radio" name="amount" value="500" style="width:auto;"> ₱500<br>
+<input type="radio" name="amount" value="1000" style="width:auto;"> ₱1000<br>
+<label>Or custom amount:</label>
+<input type="number" placeholder="ex. 250">
+<label>Your Name:</label>
+<input required placeholder="Your name">
+<label>Payment:</label>
+<select><option>GCash</option><option>Bank Transfer</option><option>COD</option></select>
+<button type="submit">Donate Now 🐾</button>
+</form>
+</div>
+</div>
+<div id="adoptions" class="panel">
+<div class="box">
+<h2>Adopt A Cutie 🐾</h2>
+<p>These babies are waiting for their forever home. Adoption is free! Some of them are in pairs and they really want to stay together, so please don't separate them.</p>
+</div>
+<div class="card"><img src="pic13.jpg" alt="Brown dog and white cat wearing red heart sunglasses and pink robes"><h3>Mochi & Biscuit</h3><p>Bonded Pair • Dog + Cat • Sweet, calm & best friends. Must be adopted together!</p></div>
+<div class="card"><img src="pic14.jpg" alt="Brown dog and white cat in heart sunglasses sitting on bed"><h3>Mochi & Biscuit - Photo 2</h3><p>Same pair! They love cuddles and wearing matching outfits.</p></div>
+<div class="card"><img src="pic16.jpg" alt="Two small brown dogs in Valentine outfits with heart balloons"><h3>lila and lala</h3><p>Pair • 2 Small Dogs • Both wear heart sunglasses, super cute together!</p></div>
+<div class="card"><img src="pic17.jpg" alt="Brown poodle in pink pajamas with owner"><h3>Brenda 🐶</h3><p>Poodle • 1 year old • Gentle, loves pajamas & treats!</p></div>
+<div class="box">
+<h3>Adoption Form</h3>
+<form action="#adoptions">
+<label>Your Name:</label><input required>
+<label>Contact:</label><input required placeholder="09XX or email">
+<label>Which pet?</label>
+<select><option>Mochi & Biscuit</option><option>lila and lala</option><option>Brenda</option><option>Not sure yet</option></select>
+<label>Why do you want to adopt?</label><textarea rows="3" placeholder="Tell us a little about you and your home..."></textarea>
+<button type="submit">Submit</button>
+</form>
+</div>#ffbfd5#ffc700#ff80b3
+</div>
+><div id="contact" class="panel">
+<div class="box">
+<h2>Contact Us!</h2>
+<p>Message us anytime, we reply as soon as we can!</p>
+<p>Email: <a href="mailto:Blushandblaze@gmail.com">Blushandblaze@gmail.com</a></p>
+<p>Number: <a href="tel:0992676798">0992676798</a></p>
+<p>Facebook: Blush & Blaze</p>
+<p>TikTok: @blush.nd.blaze</p>
+<p>Instagram: Blush. Nd. Blaze</p>
+</div>
+</div>
+<div id="home" class="panel">
+<div class="box" style="text-align:center;">
+<h2>Welcome to Blush & Blaze!!</h2>
+<p>We're an online clothing + cosmetics shop made with love. Basically, if you're feeling soft today, we got you. If you're feeling bold, we got you too.</p>
+<p><a href="#shop" class="btn">Shop Blush 🩷</a> <a href="#shop" class="btn">Shop Blaze ❤️</a> <a href="#adoptions" class="btn">Meet the Pets 🐾</a></p>
+</div>
+<div class="card"><img src="pic6.jpg" alt="Pink dress, red sweater and pink bag"><h3>Blush by Shastah</h3><p>Soft, sweet, and a little bit energetic in the best way.</p></div>
+<div class="card"><img src="pic4.jpg" alt="Red heels, red bag, perfume"><h3>Blaze by Alexis</h3><p>Bold, red, and not afraid to stand out.</p></div>
+<div class="card"><img src="pic8.jpg" alt="Pink heels and pink bag"><h3>Not Just For Humans, But Also For Strays!</h3><p>For every ₱100 you spend, ₱30 goes straight to strays. So your glow-up helps them too.</p><a href="#donations" class="btn">Donate Now</a></div>
+<div class="cause"><b>30% goes to our Adoption Center for Stray Animals</b><br>For their food, shelter, supplies & medicine.</div>
+</div>
+
+</main>
+
+<div class="cause">30% goes to strays • Soft in Pink, Bold in Red.</div>
+<footer>
+<p><b>Blush & Blaze by Shastah & Alexis | 10 - Tanzanite</b></p>
+<p>2026 Blush & Blaze • credits for the use of pictures</p>
+</footer>
+
+</body>
+</html>
